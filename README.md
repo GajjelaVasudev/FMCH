@@ -36,6 +36,40 @@ The demonstration covers:
 - Administrator dashboard and operational monitoring.
 - AWW account management.
 
+## Application Screenshots
+
+### AWW Dashboard
+![AWW Dashboard](docs/screenshots/aww-dashboard.png)
+
+### Maternal Records
+![Mother Directory](docs/screenshots/mother-directory-aww.png)
+
+### AI-Assisted Assessment
+![AI Assessment](docs/screenshots/ai-assesment.png)
+
+### Follow-up Management
+![Follow-ups](docs/screenshots/follow-ups.png)
+
+### Administrator Dashboard
+![Admin Dashboard](docs/screenshots/admin_dashboard.png)
+
+### High-Risk Monitoring
+![High-Risk Admin View](docs/screenshots/high-risk-admin.png)
+
+### Counselling Oversight
+![Counselling Admin View](docs/screenshots/counselling-admin-view.png)
+
+### AWW Management
+![AWW Management](docs/screenshots/aww-management.png)
+
+## AI Development Experience — Code0
+
+Code0 was used as an AI-assisted development tool during implementation, debugging, integration and testing.
+
+The development activities, independent verification and outcomes are documented here:
+
+[Read the Code0 Development Activity Report](docs/CODE0_ACTIVITY_REPORT.md)
+
 ## The Problem
 
 Frontline maternal-care workflows can involve multiple records, recurring counselling visits, follow-up responsibilities and coordination between field workers and administrators.
