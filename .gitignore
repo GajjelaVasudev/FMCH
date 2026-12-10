@@ -1,0 +1,109 @@
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+secrets.json
+
+# ==========================================
+# Dependencies & Virtual Environments
+# ==========================================
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Go
+vendor/
+
+# ==========================================
+# Build Outputs & Compiled Binaries
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+coverage/
+
+# C / C++ / Go / Java
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+
+# ==========================================
+# Logs, Caches & Temporary Files
+# ==========================================
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# IDEs & Text Editors
+# ==========================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains (IntelliJ, PyCharm, WebStorm, GoLand)
+.idea/
+*.iml
+
+# Sublime Text & Vim
+*.sublime-workspace
+*.sublime-project
+.*.swp
+
+# ==========================================
+# Operating System Files
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
