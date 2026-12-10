@@ -57,6 +57,9 @@ const counsellingSchema = new mongoose.Schema({
     timestamps: true
 });
 
+counsellingSchema.index({ motherId: 1, status: 1 });
+counsellingSchema.index({ awwId: 1, status: 1, counsellingDate: -1 });
+
 const counsellingModel = mongoose.model('counselling', counsellingSchema);
 
 module.exports = counsellingModel;

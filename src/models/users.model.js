@@ -31,12 +31,18 @@ const userSchema = new mongoose.Schema(
     assignedVillages: {
         type: String,
         trim: true
+    },
+    isActive: {
+        type: Boolean,
+        default: true
     }
 
 
 },{
     timestamps: true
 })
+
+userSchema.index({ role: 1, isActive: 1 });
 
 
 const userModel = mongoose.model('user', userSchema)
