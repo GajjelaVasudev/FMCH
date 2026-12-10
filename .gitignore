@@ -107,3 +107,4 @@ $RECYCLE.BIN/
 # Linux
 .directory
 .Trash-*
+.code0/

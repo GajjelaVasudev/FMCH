@@ -19,4 +19,4 @@ async function uploadImages_forURL(file){
     }
 }
 
-module.exports = { uploadImages }
+module.exports = { uploadImages_forURL }

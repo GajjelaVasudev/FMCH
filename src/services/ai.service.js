@@ -34,19 +34,45 @@ async function generateRecommendations(data) {
         Do not use markdown.
         Do not wrap the JSON in code blocks.
         `;
-    const response = await ai.models.generateContent({
-    model: "gemini-3.6-flash",
-    contents: prompt
-    });
-
+    let response;
     try {
-        const jsonResponse = JSON.parse(response.text);
-        return jsonResponse;
+        response = await ai.models.generateContent({
+            model: "gemini-3.6-flash",
+            contents: prompt
+        });
+    } catch (error) {
+        console.error("Error calling AI model:", error);
+        throw new Error("AI service error: " + error.message);
+    }
 
+    if (!response || typeof response.text !== "string" || !response.text.trim()) {
+        throw new Error("Empty response from AI model");
+    }
+
+    let jsonResponse;
+    try {
+        jsonResponse = JSON.parse(response.text);
     } catch (error) {
         console.error("Error parsing JSON response:", error);
         throw new Error("Invalid JSON response from AI model");
     }
+
+    const validRiskLevels = ["low", "medium", "high"];
+    const normalizedRisk = typeof jsonResponse?.riskLevel === "string" ? jsonResponse.riskLevel.toLowerCase() : "";
+    const followUpDays = Number(jsonResponse?.followUpDays);
+
+    if (
+        !jsonResponse ||
+        typeof jsonResponse !== "object" ||
+        !validRiskLevels.includes(normalizedRisk) ||
+        !Array.isArray(jsonResponse.recommendations) ||
+        !Number.isFinite(followUpDays) ||
+        followUpDays < 0
+    ) {
+        throw new Error("Invalid response structure from AI model");
+    }
+
+    return jsonResponse;
 }
 
 

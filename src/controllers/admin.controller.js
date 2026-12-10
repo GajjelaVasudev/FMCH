@@ -32,7 +32,7 @@ async function getDashboardData(req, res){
     const end = new Date()
     end.setHours(23, 59, 59, 999);
 
-    const completedSessions = await counsellingModel.countDocuments({counsellingDate: {$gte: start, $lte: end}, sessionCompleted: true});
+    const completedSessions = await counsellingModel.countDocuments({counsellingDate: {$gte: start, $lte: end}, status: 'completed'});
 
 
     const sessionsToday = await counsellingModel.countDocuments({counsellingDate: {$gte: start, $lte: end}});
@@ -54,7 +54,7 @@ async function getDashboardData(req, res){
 
 async function getSessions(req, res){
     const sessions = await counsellingModel.find()
-            .populate("motherId", "name age Village risklevel")
+            .populate("motherId", "name age village risklevel")
             .populate("awwId", "username email phoneNumber")
     res.status(200).json({
         message: 'Sessions fetched successfully',

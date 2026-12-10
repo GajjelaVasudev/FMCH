@@ -1,11 +1,41 @@
 const userModel = require('../models/users.model')
+const bcrypt = require('bcrypt')
+const jwt = require('jsonwebtoken')
+
+const cookieOptions = {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax'
+};
+
+function sanitizeUser(user) {
+    return {
+        _id: user._id,
+        username: user.username,
+        email: user.email,
+        role: user.role
+    };
+}
 
 async function registerUser(req, res){
     const { username, email, password, role } = req.body;
 
+    if (!username || !email || !password) {
+        return res.status(400).json({ message: 'Username, email, and password are required' });
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (typeof email !== 'string' || !emailRegex.test(email.trim())) {
+        return res.status(400).json({ message: 'Invalid email format' });
+    }
+
+    if (typeof password !== 'string' || password.length < 8) {
+        return res.status(400).json({ message: 'Password must be at least 8 characters long' });
+    }
+
     const existingUser = await userModel.findOne(
         { $or: [{ username }, { email }] }
-    ); // endhuku anthey it returns true if either username or email already exists
+    ); // it returns true if either username or email already exists
 
     if(existingUser){
         return res.status(400).json({ message: 'Username or email already exists' });
@@ -27,9 +57,9 @@ async function registerUser(req, res){
         process.env.JWT_SECRET
     )
 
-    res.cookie('token', token)
+    res.cookie('token', token, cookieOptions)
 
-    res.status(201).json({ message: 'User registered successfully', user });
+    res.status(201).json({ message: 'User registered successfully', user: sanitizeUser(user) });
 
 }
 
@@ -62,10 +92,10 @@ async function LoginUser(req, res){
         process.env.JWT_SECRET
     )
 
-    res.cookie('token', token)
+    res.cookie('token', token, cookieOptions)
 
     res.status(200).json(
-        { message: 'User logged in successfully', token , user}
+        { message: 'User logged in successfully', user: sanitizeUser(user) }
     )
 }
 
