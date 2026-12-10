@@ -21,6 +21,21 @@ The platform provides separate experiences for frontline workers and administrat
 
 FMCH aims to make maternal-care workflows more organized, traceable and accessible through a role-based digital system.
 
+## Application Demonstration
+
+Watch the complete walkthrough of Frontline Maternal Care Hub (FMCH):
+
+**[Watch the FMCH Application Demo]([YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1XqXhx_DSSS1I2LmZ2jzyLIP3Ng_9d63v/view?usp=sharing))**
+
+The demonstration covers:
+
+- AWW authentication and dashboard.
+- Maternal record management and mother profiles.
+- Counselling sessions and AI-assisted assessment.
+- Follow-up management.
+- Administrator dashboard and operational monitoring.
+- AWW account management.
+
 ## The Problem
 
 Frontline maternal-care workflows can involve multiple records, recurring counselling visits, follow-up responsibilities and coordination between field workers and administrators.
