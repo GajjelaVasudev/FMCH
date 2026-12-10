@@ -2,155 +2,194 @@
 
 **Project:** Frontline Maternal Care Hub (FMCH)  
 **Developer:** Gajjela Vasudev  
-**Technology:** MERN Stack (MongoDB, Express.js, React.js, Node.js)  
 **AI Development Tool:** Code0 – VS Code Extension  
-**Repository:** https://github.com/GajjelaVasudev/FMCH
+**Technology Stack:** MongoDB, Express.js, React.js, Node.js  
+**Repository:** [GajjelaVasudev/FMCH](https://github.com/GajjelaVasudev/FMCH)
 
 ---
 
 ## 1. Overview
 
-During the development of Frontline Maternal Care Hub (FMCH), I used Code0 as an AI-assisted development tool to support implementation, debugging, code improvement, and validation across the full-stack application.
+During the development of Frontline Maternal Care Hub (FMCH), I used Code0 as an AI-assisted development tool to support application understanding, backend implementation, frontend integration, debugging, and testing.
 
-Rather than treating AI-generated code as a finished solution, I used an iterative development approach: understanding the requirement, using AI assistance where appropriate, reviewing the suggested implementation, integrating it into the application, and independently verifying the resulting behavior.
+I followed an iterative development approach in which I used Code0 to explore implementation approaches, address development challenges, and improve existing components. I reviewed the suggested implementations, integrated relevant changes into the project, and independently verified the resulting application behavior.
 
-My focus was on using AI to improve development efficiency while maintaining responsibility for architectural decisions, application functionality, security, and code quality.
+My objective was to use AI assistance to improve development efficiency while maintaining responsibility for technical decisions, application architecture, security, functionality, and code quality.
 
 ## 2. Code0 Development Activities
 
 ### Activity 1: Backend API Development and Application Architecture
 
-**Objective:** Develop structured backend APIs to support the application's maternal-care workflows.
+**Development objective**
 
-**Code0 assistance:**
-- Assisted with understanding and implementing Express.js route and controller responsibilities.
-- Helped structure API operations for maternal records, counselling sessions, follow-ups, and administrative workflows.
-- Supported implementation of request validation, response handling, and error-handling patterns.
-- Helped identify opportunities to keep route handling, business logic, and database operations organized.
+Build a structured Express.js backend capable of supporting maternal record management, counselling sessions, follow-up tracking, and administrative operations.
 
-**Independent verification:**
+**How Code0 assisted**
+
+- Helped with understanding the backend architecture and responsibilities of routes, controllers, middleware, and services.
+- Assisted in developing and refining REST API operations for maternal records and counselling workflows.
+- Supported implementation of request validation and consistent error-handling patterns.
+- Helped review the separation of API routing, application logic, and database operations.
+
+**Independent verification**
+
 - Reviewed the API implementation and its integration with the frontend.
-- Checked API responses and expected behavior.
-- Ran the backend automated test suite.
+- Checked expected API responses and error-handling behavior.
+- Executed the backend automated test suite.
 
-**Outcome:** A structured backend API supporting the application's core AWW and administrator workflows.
+**Final outcome**
+
+Established a structured Express.js backend supporting the core application workflows for AWW and administrator accounts.
 
 ### Activity 2: Authentication and Role-Based Access Control
 
-**Objective:** Implement secure authentication and ensure that different user roles can access only their authorized functionality.
+**Development objective**
 
-**Code0 assistance:**
-- Assisted with reviewing JWT-based authentication and HTTP-only cookie handling.
-- Helped identify authorization requirements for Admin and AWW users.
-- Supported improvements to protected API routes and account-status checks.
-- Helped review public registration restrictions and privileged account provisioning.
+Implement authentication and authorization so that administrators and frontline workers have access only to their permitted application functionality.
 
-**Independent verification:**
-- Tested Admin and AWW login workflows.
+**How Code0 assisted**
+
+- Supported the implementation and review of JWT-based authentication.
+- Helped examine HTTP-only cookie handling and protected application routes.
+- Assisted with reviewing role-based authorization requirements for Admin and AWW accounts.
+- Helped identify account-status checks and restrictions on public registration of privileged accounts.
+
+**Independent verification**
+
+- Tested Admin and AWW authentication through the deployed application.
 - Verified that an AWW account could not access administrative dashboard functionality.
-- Checked that authentication remained valid after refreshing the application.
+- Checked session persistence after refreshing the application.
 - Reviewed backend authorization behavior.
 
-**Outcome:** Role-based authentication and authorization workflows implemented for the two application roles.
+**Final outcome**
+
+Implemented separate authenticated experiences for Admin and AWW users, with protected routes and backend authorization checks.
 
 ### Activity 3: MongoDB Integration and Data Management
 
-**Objective:** Ensure reliable database operations and maintain appropriate relationships between users, maternal records, and counselling sessions.
+**Development objective**
 
-**Code0 assistance:**
-- Supported debugging and review of MongoDB/Mongoose integration.
-- Assisted with reviewing model queries and database-backed API operations.
-- Helped identify ownership and access-control requirements when retrieving or updating records.
-- Supported improvements to query filtering, pagination, and database indexing.
+Integrate MongoDB with the application and support reliable management of users, maternal records, and counselling sessions.
 
-**Independent verification:**
-- Verified MongoDB Atlas connectivity.
+**How Code0 assisted**
+
+- Helped investigate and review MongoDB/Mongoose integration.
+- Supported examination of database queries and model interactions.
+- Assisted with reviewing data ownership requirements for AWW-specific maternal records.
+- Helped improve database query handling, filtering, pagination, and indexing.
+
+**Independent verification**
+
+- Verified connectivity with MongoDB Atlas.
 - Checked that application records could be retrieved through the relevant workflows.
-- Reviewed ownership checks for AWW-specific maternal records.
+- Reviewed ownership restrictions for AWW-managed records.
 - Tested database-backed application functionality.
 
-**Outcome:** MongoDB Atlas integrated with the backend, with database operations supporting the application's core workflows.
+**Final outcome**
+
+Integrated MongoDB Atlas with the Express backend to support persistent application data and role-specific record access.
 
 ### Activity 4: Frontend and Backend Workflow Integration
 
-**Objective:** Connect the React frontend to backend APIs and deliver complete user workflows.
+**Development objective**
 
-**Code0 assistance:**
-- Assisted with reviewing frontend API integration and request handling.
+Connect the React frontend with backend APIs and deliver functional workflows for both application roles.
+
+**How Code0 assisted**
+
+- Assisted with reviewing frontend API communication and request handling.
 - Supported debugging of authentication and application-state behavior.
-- Helped connect maternal record management, counselling, and follow-up workflows to backend functionality.
-- Assisted with identifying frontend/backend integration issues.
+- Helped examine the integration of maternal record management, counselling, and follow-up workflows.
+- Assisted in identifying and resolving frontend/backend integration issues.
 
-**Independent verification:**
-- Tested the Admin and AWW dashboards.
+**Independent verification**
+
+- Tested the AWW and Admin dashboards.
 - Verified maternal record management and counselling workflows.
-- Checked session persistence and protected navigation.
-- Tested the deployed application through the production frontend.
+- Checked protected navigation and session persistence.
+- Tested the application through its deployed production frontend.
 
-**Outcome:** A functional React frontend integrated with the Express backend and MongoDB database.
+**Final outcome**
+
+Delivered a React and TypeScript frontend integrated with the Express backend, supporting the application's primary user journeys.
 
 ### Activity 5: Debugging, Testing, and Production Readiness
 
-**Objective:** Improve application reliability and prepare the full-stack application for deployment.
+**Development objective**
 
-**Code0 assistance:**
-- Used AI assistance to investigate implementation issues and review potential fixes.
-- Supported debugging and code refinement across backend and frontend components.
-- Assisted with reviewing error handling, security configuration, and deployment-related issues.
-- Helped identify areas requiring additional testing and verification.
+Improve application reliability, investigate implementation issues, and prepare the full-stack application for production deployment.
 
-**Independent verification:**
+**How Code0 assisted**
+
+- Supported investigation of development issues and potential implementation fixes.
+- Assisted with reviewing and refining application error handling.
+- Helped examine security configuration and frontend/backend integration behavior.
+- Supported the review of testing and deployment readiness.
+
+**Independent verification**
+
 - Executed the backend automated test suite: **15/15 tests passed**.
 - Ran the frontend TypeScript typecheck successfully.
 - Ran the frontend production build successfully.
-- Verified the deployed backend health endpoint returned HTTP 200.
+- Verified that the deployed backend health endpoint returned HTTP 200.
 - Manually tested the deployed authentication and major application workflows.
 
-**Outcome:** The application was deployed with a successful backend test run, frontend validation, and manual production verification.
+**Final outcome**
+
+Successfully deployed the FMCH application with passing backend tests, successful frontend validation, and manual verification of major production workflows.
 
 ---
 
 ## 3. Independent Engineering Contribution
 
-Code0 was used as a development assistant, not as a replacement for engineering judgment.
+Code0 was used as an AI-assisted development tool, while engineering decisions and final implementation responsibility remained with me.
 
-Throughout the development process, I remained responsible for:
+My responsibilities throughout the development process included:
 
-- Understanding the application requirements and defining the expected workflows.
-- Reviewing and integrating suggested code into the existing project architecture.
-- Making implementation decisions based on application requirements.
-- Testing the behavior of implemented features.
-- Investigating errors and validating fixes.
+- Understanding the project requirements and translating them into application workflows.
+- Reviewing suggested implementations before integrating them into the existing codebase.
+- Maintaining the frontend and backend application structure.
+- Making technical decisions based on project requirements.
 - Reviewing authentication, authorization, and data ownership requirements.
-- Verifying the deployed application independently.
+- Running tests and investigating implementation issues.
+- Verifying application behavior independently after integrating changes.
+- Preparing the application for deployment and documenting its architecture.
 
-I understand that generated code must be reviewed and tested before it can be trusted in a working application.
+I treated AI-generated suggestions as implementation assistance rather than automatically accepting them as correct. The resulting application was reviewed and tested before being considered complete.
 
-## 4. Final Project Verification
+## 4. Testing and Verification Results
+
+The following checks were completed during application development and production verification.
 
 | Verification | Result |
 |---|---|
-| Backend automated tests | 15/15 passed |
+| Backend automated test suite | 15/15 tests passed |
 | Frontend TypeScript typecheck | Passed |
 | Frontend production build | Passed |
 | MongoDB Atlas connectivity | Verified |
-| Backend production health check | HTTP 200 |
+| Backend production health endpoint | HTTP 200 |
 | Admin authentication | Manually verified |
 | AWW authentication | Manually verified |
-| Role-based access restriction | Manually verified |
-| Counselling workflow | Manually verified |
+| Role-based access restrictions | Manually verified |
+| Admin session persistence | Manually verified |
+| Counselling and assessment workflow | Manually verified |
 
-*Note: Backend automated tests use mocked model interactions. Manual production verification is documented separately and should not be interpreted as comprehensive end-to-end or clinical validation.*
+**Testing limitation:** The backend automated tests use mocked model interactions. These tests validate the tested application logic but do not represent comprehensive end-to-end testing against a live database. Manual production verification was performed separately.
 
-## 5. Key Takeaway
+## 5. Key Learning and Takeaway
 
-This project helped me understand how AI-assisted development can be incorporated into a practical full-stack engineering workflow.
+Working with Code0 during FMCH development helped me explore how AI-assisted development can contribute to a practical full-stack engineering workflow.
 
-The most valuable use of Code0 was not simply generating code, but accelerating implementation and debugging while allowing me to focus on understanding system behavior, reviewing changes, validating integrations, and ensuring that the final application worked as intended.
+The experience reinforced the importance of combining AI assistance with independent technical judgment, code review, debugging, testing, and validation.
 
-**Project Repository:** https://github.com/GajjelaVasudev/FMCH  
+Rather than focusing only on generating implementation code, I used the development process to understand how individual components interact, how application workflows are connected, and how to verify that the resulting system behaves as expected.
+
+**Project Repository:** https://github.com/GajjelaVasudev/FMCH
+
 **Live Application:** https://fmch-frontend.vercel.app
+
+**Application Demonstration:** https://drive.google.com/file/d/1XqXhx_DSSS1I2LmZ2jzyLIP3Ng_9d63v/view?usp=sharing
 
 ---
 
-*This report should reflect the actual Code0 activities performed during development. Each activity must be retained only if it corresponds to genuine Code0 usage and can be explained or supported through your development history.*
+*This report documents the AI-assisted development approach, independent verification, and outcomes associated with the FMCH project.*
