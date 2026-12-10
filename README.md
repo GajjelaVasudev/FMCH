@@ -25,7 +25,7 @@ FMCH aims to make maternal-care workflows more organized, traceable and accessib
 
 Watch the complete walkthrough of Frontline Maternal Care Hub (FMCH):
 
-**[Watch the FMCH Application Demo]([YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1XqXhx_DSSS1I2LmZ2jzyLIP3Ng_9d63v/view?usp=sharing))**
+**[Watch the FMCH Application Demo](https://drive.google.com/file/d/1XqXhx_DSSS1I2LmZ2jzyLIP3Ng_9d63v/view?usp=sharing)**
 
 The demonstration covers:
 
