@@ -57,6 +57,10 @@ const motherSchema = new mongoose.Schema(
     }
 )
 
+motherSchema.index({ assignedAWW: 1, nextCounsellingDate: 1 });
+motherSchema.index({ assignedAWW: 1, risklevel: 1 });
+motherSchema.index({ risklevel: 1 });
+
 const motherModel = mongoose.model('mother', motherSchema);
 
 module.exports = motherModel;

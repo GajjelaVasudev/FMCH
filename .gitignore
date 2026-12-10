@@ -4,6 +4,7 @@
 .env
 .env.local
 .env.*.local
+.code0/
 *.pem
 *.key
 *.crt
@@ -108,3 +109,5 @@ $RECYCLE.BIN/
 .directory
 .Trash-*
 .code0/
+# TypeScript build cache
+*.tsbuildinfo
